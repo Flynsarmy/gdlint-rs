@@ -1,0 +1,16 @@
+pub mod ast;
+pub mod basic_checks;
+pub mod class_checks;
+pub mod cli;
+pub mod config;
+pub mod design_checks;
+pub mod format_checks;
+pub mod if_return_checks;
+pub mod ignore;
+pub mod lexer;
+pub mod linter;
+pub mod misc_checks;
+pub mod name_checks;
+pub mod parser;
+pub mod problem;
+pub mod semantic;
